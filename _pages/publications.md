@@ -14,6 +14,8 @@ nav_order: 1
 <div class="publications">
      
   <h2 class="year">2026</h2>
+  <h3 class="category">Preprints</h3>
+  {% bibliography -f papers -q @*[pubid=ePrintACHY26]* %}
   <h3 class="category">Domestic Conferences</h3>
   {% bibliography -f papers -q @*[pubid=ISEC:ICS26]* %}
   {% bibliography -f papers -q @*[pubid=SCIS:MHTCS26]* %}
